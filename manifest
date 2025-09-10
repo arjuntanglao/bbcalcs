@@ -1,0 +1,18 @@
+{
+  "app_id": "your_app_id",
+  "name": "Margin Calculator",
+  "logo": "https://example.com/logo.png",
+  "base_url": "https://your-hosted-url.com",
+  "scopes": [],
+  "messenger": {
+    "url": "/Margin Calculator.html",
+    "compact_height": 300,
+    "full_height": 600
+  },
+  "placement": {
+    "messenger": {
+      "name": "Margin Calculator",
+      "icon": "https://example.com/icon.png"
+    }
+  }
+}
